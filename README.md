@@ -29,6 +29,7 @@ I use AI-assisted development tools. Product direction, architecture, integratio
 | Distributed queue | Competing consumers using an embedded NATS server | [Code, test, and scope](samples/distributed-queue/README.md) |
 | Workspace protection | Snapshot/restore behavior, artifact exclusions, file permissions, failure handling | [Code, tests, and scope](samples/workspace-protection/README.md) |
 | Project loading | In-flight deduplication, cancellation, stale-response suppression, retry | [Code, tests, and scope](samples/project-loading/README.md) |
+| Hermes + Ollama integration | Live prompt → Hermes planner → Ollama model telemetry and verification output | [Runnable sample](ai-tinkerers/README.md) |
 
 ## Demos and posts
 
@@ -47,9 +48,10 @@ From this folder:
 (cd samples/distributed-queue && go test -race -count=1 ./...)
 (cd samples/workspace-protection && go test -race -count=1 ./...)
 (cd samples/project-loading && npm test)
+(cd ai-tinkerers && go test ./...)
 ```
 
-The first Go command may download public dependencies. The queue test launches its own broker bound to loopback; no installed NATS service is required. The loader sample has no npm dependencies. No Docker, model server, credentials, private repository, or OM installation is needed.
+The first Go command may download public dependencies. The queue test launches its own broker bound to loopback; no installed NATS service is required. The loader sample has no npm dependencies. The AI Tinkerers unit tests use local HTTP fakes and do not require a model server. To run its live integration, start Hermes and Ollama and follow the [sample instructions](ai-tinkerers/README.md).
 
 See [verification](docs/verification.md) for the recorded checks, and [provenance](docs/provenance.md) for source revisions and extraction changes.
 
