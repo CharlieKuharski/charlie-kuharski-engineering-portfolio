@@ -16,6 +16,12 @@ I use AI-assisted development tools. Product direction, architecture, integratio
 
 ![OpenMission screenshot](media/screenshot.png)
 
+## Scan to view the portfolio
+
+[![QR code linking to this portfolio's GitHub repository](media/portfolio-qr.png)](https://github.com/CharlieKuharski/charlie-kuharski-engineering-portfolio)
+
+Scan the QR code to open the public portfolio repository.
+
 
 ## Five-minute review
 
